@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T20:00:39+00:00",
+ "generated_at": "2026-12-25T23:57:27+00:00",
  "status": {
-  "watchworks": "ok 48",
+  "watchworks": "ok 47",
   "runpod": "ok 68",
-  "vast": "ok 64 offers -> 47 rows",
+  "vast": "ok 64 offers -> 46 rows",
   "ovhcloud": "ok 32",
   "scaleway": "ok 0",
   "verda": "ok 58",
@@ -35,8 +35,8 @@
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.2681
   },
@@ -48,8 +48,8 @@
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.6504
   },
@@ -57,53 +57,53 @@
    "provider": "vast",
    "gpu": "A100 SXM 80GB",
    "tier": "any",
-   "usd_hr": 0.4015,
+   "usd_hr": 0.6681,
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.4015
+   "native_price_hr": 0.6681
   },
   {
    "provider": "vast",
    "gpu": "A100 SXM 80GB",
    "tier": "verified",
-   "usd_hr": 0.4015,
+   "usd_hr": 0.6681,
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.4015
+   "native_price_hr": 0.6681
   },
   {
    "provider": "vast",
    "gpu": "B200",
    "tier": "any",
-   "usd_hr": 8.1278,
+   "usd_hr": 7.5028,
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 8.1278
+   "native_price_hr": 7.5028
   },
   {
    "provider": "vast",
    "gpu": "B200",
    "tier": "verified",
-   "usd_hr": 8.1278,
+   "usd_hr": 7.5028,
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 8.1278
+   "native_price_hr": 7.5028
   },
   {
    "provider": "vast",
@@ -113,8 +113,8 @@
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 2.3356
   },
@@ -126,8 +126,8 @@
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 3.0696
   },
@@ -139,8 +139,8 @@
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 2.336
   },
@@ -152,8 +152,8 @@
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 2.336
   },
@@ -165,8 +165,8 @@
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 3.3041
   },
@@ -174,14 +174,14 @@
    "provider": "vast",
    "gpu": "H200",
    "tier": "verified",
-   "usd_hr": 3.9018,
+   "usd_hr": 4.2127,
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 3.9018
+   "native_price_hr": 4.2127
   },
   {
    "provider": "vast",
@@ -191,49 +191,36 @@
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.0689
   },
   {
    "provider": "vast",
-   "gpu": "RTX 3090",
-   "tier": "verified",
-   "usd_hr": 0.1696,
-   "location": null,
-   "eu_location": null,
-   "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
-   "currency": "USD",
-   "native_price_hr": 0.1696
-  },
-  {
-   "provider": "vast",
    "gpu": "RTX 4090",
    "tier": "any",
-   "usd_hr": 0.34,
+   "usd_hr": 0.277,
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.34
+   "native_price_hr": 0.277
   },
   {
    "provider": "vast",
    "gpu": "RTX 4090",
    "tier": "verified",
-   "usd_hr": 0.4136,
+   "usd_hr": 0.4074,
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.4136
+   "native_price_hr": 0.4074
   },
   {
    "provider": "vast",
@@ -243,8 +230,8 @@
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.4477
   },
@@ -256,8 +243,8 @@
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.4477
   },
@@ -269,8 +256,8 @@
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.5659
   },
@@ -282,8 +269,8 @@
    "location": null,
    "eu_location": null,
    "source": "https://gpu.watchworks.dev/api/prices",
-   "source_updated_at": "2026-12-25T20:00:11.840Z",
-   "fetched_at": "2026-12-25T20:00:15+00:00",
+   "source_updated_at": "2026-12-25T23:30:38.110Z",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.5659
   },
@@ -296,7 +283,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 2.39
   },
@@ -309,7 +296,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 5.49
   },
@@ -322,7 +309,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 2.09
   },
@@ -335,7 +322,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 1.19
   },
@@ -348,7 +335,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 1
   },
@@ -361,7 +348,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 2.19
   },
@@ -374,7 +361,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 1.39
   },
@@ -387,7 +374,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.59
   },
@@ -400,7 +387,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 8.99
   },
@@ -413,7 +400,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 5.98
   },
@@ -426,7 +413,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 9.29
   },
@@ -439,7 +426,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 6.94
   },
@@ -452,7 +439,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 9.29
   },
@@ -465,7 +452,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.13
   },
@@ -478,7 +465,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.17
   },
@@ -491,7 +478,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.18
   },
@@ -504,7 +491,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.5
   },
@@ -517,7 +504,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.22
   },
@@ -530,7 +517,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.27
   },
@@ -543,7 +530,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.19
   },
@@ -556,7 +543,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.27
   },
@@ -569,7 +556,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.28
   },
@@ -582,7 +569,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.89
   },
@@ -595,7 +582,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.34
   },
@@ -608,7 +595,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.39
   },
@@ -621,7 +608,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 1.39
   },
@@ -634,7 +621,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.69
   },
@@ -647,7 +634,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 4.39
   },
@@ -660,7 +647,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 2.69
   },
@@ -673,7 +660,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 3.19
   },
@@ -686,7 +673,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 2.59
   },
@@ -699,7 +686,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 2.89
   },
@@ -712,7 +699,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 1.99
   },
@@ -725,7 +712,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 5.29
   },
@@ -738,7 +725,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 3.59
   },
@@ -751,7 +738,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 3.79
   },
@@ -764,7 +751,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.69
   },
@@ -777,7 +764,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.82
   },
@@ -790,7 +777,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.69
   },
@@ -803,7 +790,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 1.09
   },
@@ -816,7 +803,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.79
   },
@@ -829,7 +816,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.24
   },
@@ -842,7 +829,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.28
   },
@@ -855,7 +842,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.2
   },
@@ -868,7 +855,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.49
   },
@@ -881,7 +868,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 1.09
   },
@@ -894,7 +881,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.74
   },
@@ -907,7 +894,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.25
   },
@@ -920,7 +907,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.17
   },
@@ -933,7 +920,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.25
   },
@@ -946,7 +933,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.19
   },
@@ -959,7 +946,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.27
   },
@@ -972,7 +959,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.16
   },
@@ -985,7 +972,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.69
   },
@@ -998,7 +985,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.33
   },
@@ -1011,7 +998,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.57
   },
@@ -1024,7 +1011,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.72
   },
@@ -1037,7 +1024,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.72
   },
@@ -1050,7 +1037,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.96
   },
@@ -1063,7 +1050,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.82
   },
@@ -1076,7 +1063,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 1.64
   },
@@ -1089,7 +1076,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 2.69
   },
@@ -1102,7 +1089,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 1.69
   },
@@ -1115,7 +1102,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.69
   },
@@ -1128,7 +1115,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 1.39
   },
@@ -1141,7 +1128,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 2.79
   },
@@ -1154,7 +1141,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 1.69
   },
@@ -1167,7 +1154,7 @@
    "eu_location": null,
    "source": "https://api.runpod.io/graphql (gpuTypes)",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.23
   },
@@ -1175,38 +1162,38 @@
    "provider": "vast",
    "gpu": "Quadro P2000",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0304,
+   "usd_hr": 0.0285,
    "location": "Nevada, US",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.0304
+   "native_price_hr": 0.0285
   },
   {
    "provider": "vast",
    "gpu": "Quadro P4000",
    "tier": "marketplace min, per GPU",
    "usd_hr": 0.0404,
-   "location": "Texas, US",
+   "location": "Oregon, US",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.0404
   },
   {
    "provider": "vast",
-   "gpu": "GTX 1070 Ti",
+   "gpu": "GTX 1080",
    "tier": "marketplace min, per GPU",
    "usd_hr": 0.0422,
    "location": "South Korea, KR",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.0422
   },
@@ -1214,79 +1201,66 @@
    "provider": "vast",
    "gpu": "Titan Xp",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0422,
+   "usd_hr": 0.0411,
    "location": "South Korea, KR",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.0422
+   "native_price_hr": 0.0411
   },
   {
    "provider": "vast",
    "gpu": "GTX 1650",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0491,
+   "usd_hr": 0.0519,
    "location": "Oregon, US",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.0491
-  },
-  {
-   "provider": "vast",
-   "gpu": "Tesla T4",
-   "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0556,
-   "location": "Hungary, HU",
-   "eu_location": true,
-   "source": "https://console.vast.ai/api/v0/bundles/",
-   "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
-   "currency": "USD",
-   "native_price_hr": 0.0556
-  },
-  {
-   "provider": "vast",
-   "gpu": "RTX 3060",
-   "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0536,
-   "location": "Norway, NO",
-   "eu_location": false,
-   "source": "https://console.vast.ai/api/v0/bundles/",
-   "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
-   "currency": "USD",
-   "native_price_hr": 0.0536
-  },
-  {
-   "provider": "vast",
-   "gpu": "RTX 5060",
-   "tier": "marketplace min, per GPU",
-   "usd_hr": 0.061,
-   "location": "Vietnam, VN",
-   "eu_location": false,
-   "source": "https://console.vast.ai/api/v0/bundles/",
-   "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
-   "currency": "USD",
-   "native_price_hr": 0.061
+   "native_price_hr": 0.0519
   },
   {
    "provider": "vast",
    "gpu": "GTX 1080 Ti",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0611,
+   "usd_hr": 0.0539,
    "location": "South Korea, KR",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.0611
+   "native_price_hr": 0.0539
+  },
+  {
+   "provider": "vast",
+   "gpu": "GTX 1660 S",
+   "tier": "marketplace min, per GPU",
+   "usd_hr": 0.0544,
+   "location": "South Korea, KR",
+   "eu_location": false,
+   "source": "https://console.vast.ai/api/v0/bundles/",
+   "source_updated_at": null,
+   "fetched_at": "2026-12-25T23:57:13+00:00",
+   "currency": "USD",
+   "native_price_hr": 0.0544
+  },
+  {
+   "provider": "vast",
+   "gpu": "RTX 3060",
+   "tier": "marketplace min, per GPU",
+   "usd_hr": 0.0544,
+   "location": "China, CN",
+   "eu_location": false,
+   "source": "https://console.vast.ai/api/v0/bundles/",
+   "source_updated_at": null,
+   "fetched_at": "2026-12-25T23:57:13+00:00",
+   "currency": "USD",
+   "native_price_hr": 0.0544
   },
   {
    "provider": "vast",
@@ -1297,7 +1271,7 @@
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.0611
   },
@@ -1310,7 +1284,7 @@
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.0611
   },
@@ -1323,22 +1297,9 @@
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.0622
-  },
-  {
-   "provider": "vast",
-   "gpu": "GTX 1660 S",
-   "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0548,
-   "location": "Vietnam, VN",
-   "eu_location": false,
-   "source": "https://console.vast.ai/api/v0/bundles/",
-   "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
-   "currency": "USD",
-   "native_price_hr": 0.0548
   },
   {
    "provider": "vast",
@@ -1349,7 +1310,7 @@
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.0689
   },
@@ -1362,20 +1323,7 @@
    "eu_location": true,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
-   "currency": "USD",
-   "native_price_hr": 0.0689
-  },
-  {
-   "provider": "vast",
-   "gpu": "RTX 3070 laptop",
-   "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0689,
-   "location": "United Kingdom, GB",
-   "eu_location": false,
-   "source": "https://console.vast.ai/api/v0/bundles/",
-   "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.0689
   },
@@ -1383,131 +1331,157 @@
    "provider": "vast",
    "gpu": "RTX 3060 Ti",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0678,
-   "location": "South Korea, KR",
-   "eu_location": false,
+   "usd_hr": 0.0689,
+   "location": "France, FR",
+   "eu_location": true,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.0678
+   "native_price_hr": 0.0689
   },
   {
    "provider": "vast",
-   "gpu": "Tesla V100",
+   "gpu": "RTX 4060",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0756,
-   "location": "California, US",
+   "usd_hr": 0.0778,
+   "location": "China, CN",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.0756
+   "native_price_hr": 0.0778
   },
   {
    "provider": "vast",
-   "gpu": "RTX 3060 laptop",
-   "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0803,
-   "location": "New Zealand, NZ",
-   "eu_location": false,
-   "source": "https://console.vast.ai/api/v0/bundles/",
-   "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
-   "currency": "USD",
-   "native_price_hr": 0.0803
-  },
-  {
-   "provider": "vast",
-   "gpu": "RTX 5060 Ti",
-   "tier": "marketplace min, per GPU",
-   "usd_hr": 0.081,
-   "location": "Vietnam, VN",
-   "eu_location": false,
-   "source": "https://console.vast.ai/api/v0/bundles/",
-   "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
-   "currency": "USD",
-   "native_price_hr": 0.081
-  },
-  {
-   "provider": "vast",
-   "gpu": "RTX 2060S",
-   "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0812,
-   "location": "Quebec, CA",
-   "eu_location": false,
-   "source": "https://console.vast.ai/api/v0/bundles/",
-   "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
-   "currency": "USD",
-   "native_price_hr": 0.0812
-  },
-  {
-   "provider": "vast",
-   "gpu": "GTX 1080",
+   "gpu": "GTX 1070 Ti",
    "tier": "marketplace min, per GPU",
    "usd_hr": 0.0411,
    "location": "South Korea, KR",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.0411
   },
   {
    "provider": "vast",
-   "gpu": "RTX 3060",
+   "gpu": "RTX 2060",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0883,
-   "location": "Spain, ES",
+   "usd_hr": 0.0827,
+   "location": "Poland, PL",
    "eu_location": true,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.0883
+   "native_price_hr": 0.0827
   },
   {
    "provider": "vast",
-   "gpu": "GTX 1070",
+   "gpu": "RTX A4000",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0472,
-   "location": "South Korea, KR",
+   "usd_hr": 0.0841,
+   "location": "Japan, JP",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.0472
+   "native_price_hr": 0.0841
+  },
+  {
+   "provider": "vast",
+   "gpu": "RTX 3070",
+   "tier": "marketplace min, per GPU",
+   "usd_hr": 0.0844,
+   "location": "California, US",
+   "eu_location": false,
+   "source": "https://console.vast.ai/api/v0/bundles/",
+   "source_updated_at": null,
+   "fetched_at": "2026-12-25T23:57:13+00:00",
+   "currency": "USD",
+   "native_price_hr": 0.0844
+  },
+  {
+   "provider": "vast",
+   "gpu": "RTX 5060 Ti",
+   "tier": "marketplace min, per GPU",
+   "usd_hr": 0.0942,
+   "location": "Poland, PL",
+   "eu_location": true,
+   "source": "https://console.vast.ai/api/v0/bundles/",
+   "source_updated_at": null,
+   "fetched_at": "2026-12-25T23:57:13+00:00",
+   "currency": "USD",
+   "native_price_hr": 0.0942
   },
   {
    "provider": "vast",
    "gpu": "Tesla P100",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0539,
-   "location": "California, US",
+   "usd_hr": 0.0744,
+   "location": "British Columbia, CA",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.0539
+   "native_price_hr": 0.0744
+  },
+  {
+   "provider": "vast",
+   "gpu": "Tesla T4",
+   "tier": "marketplace min, per GPU",
+   "usd_hr": 0.0944,
+   "location": "Hong Kong, HK",
+   "eu_location": false,
+   "source": "https://console.vast.ai/api/v0/bundles/",
+   "source_updated_at": null,
+   "fetched_at": "2026-12-25T23:57:13+00:00",
+   "currency": "USD",
+   "native_price_hr": 0.0944
+  },
+  {
+   "provider": "vast",
+   "gpu": "RTX 5060 Ti",
+   "tier": "marketplace min, per GPU",
+   "usd_hr": 0.0944,
+   "location": "Texas, US",
+   "eu_location": false,
+   "source": "https://console.vast.ai/api/v0/bundles/",
+   "source_updated_at": null,
+   "fetched_at": "2026-12-25T23:57:13+00:00",
+   "currency": "USD",
+   "native_price_hr": 0.0944
+  },
+  {
+   "provider": "vast",
+   "gpu": "RTX 5060",
+   "tier": "marketplace min, per GPU",
+   "usd_hr": 0.1037,
+   "location": "France, FR",
+   "eu_location": true,
+   "source": "https://console.vast.ai/api/v0/bundles/",
+   "source_updated_at": null,
+   "fetched_at": "2026-12-25T23:57:13+00:00",
+   "currency": "USD",
+   "native_price_hr": 0.1037
   },
   {
    "provider": "vast",
    "gpu": "RTX 4060 Ti",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.1041,
+   "usd_hr": 0.0885,
    "location": "China, CN",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.1041
+   "native_price_hr": 0.0885
   },
   {
    "provider": "vast",
@@ -1518,7 +1492,7 @@
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.1064
   },
@@ -1531,74 +1505,35 @@
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.0544
   },
   {
    "provider": "vast",
-   "gpu": "RTX 3080 Ti",
-   "tier": "marketplace min, per GPU",
-   "usd_hr": 0.1156,
-   "location": "United Kingdom, GB",
-   "eu_location": false,
-   "source": "https://console.vast.ai/api/v0/bundles/",
-   "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
-   "currency": "USD",
-   "native_price_hr": 0.1156
-  },
-  {
-   "provider": "vast",
-   "gpu": "RTX 3070 Ti",
-   "tier": "marketplace min, per GPU",
-   "usd_hr": 0.1182,
-   "location": "Norway, NO",
-   "eu_location": false,
-   "source": "https://console.vast.ai/api/v0/bundles/",
-   "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
-   "currency": "USD",
-   "native_price_hr": 0.1182
-  },
-  {
-   "provider": "vast",
-   "gpu": "RTX 3080",
-   "tier": "marketplace min, per GPU",
-   "usd_hr": 0.1222,
-   "location": "Henan, CN",
-   "eu_location": false,
-   "source": "https://console.vast.ai/api/v0/bundles/",
-   "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
-   "currency": "USD",
-   "native_price_hr": 0.1222
-  },
-  {
-   "provider": "vast",
-   "gpu": "RTX 5070",
-   "tier": "marketplace min, per GPU",
-   "usd_hr": 0.1222,
-   "location": "South Korea, KR",
-   "eu_location": false,
-   "source": "https://console.vast.ai/api/v0/bundles/",
-   "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
-   "currency": "USD",
-   "native_price_hr": 0.1222
-  },
-  {
-   "provider": "vast",
    "gpu": "RTX 4070",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.1311,
-   "location": "Colorado, US",
+   "usd_hr": 0.117,
+   "location": "Quebec, CA",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.1311
+   "native_price_hr": 0.117
+  },
+  {
+   "provider": "vast",
+   "gpu": "RTX 3080 Ti",
+   "tier": "marketplace min, per GPU",
+   "usd_hr": 0.1276,
+   "location": "Quebec, CA",
+   "eu_location": false,
+   "source": "https://console.vast.ai/api/v0/bundles/",
+   "source_updated_at": null,
+   "fetched_at": "2026-12-25T23:57:13+00:00",
+   "currency": "USD",
+   "native_price_hr": 0.1276
   },
   {
    "provider": "vast",
@@ -1609,48 +1544,74 @@
    "eu_location": true,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.1345
   },
   {
    "provider": "vast",
-   "gpu": "RTX 4070 Ti",
+   "gpu": "RTX 3060 Ti",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.1356,
-   "location": "Japan, JP",
+   "usd_hr": 0.0678,
+   "location": "Quebec, CA",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
+   "currency": "USD",
+   "native_price_hr": 0.0678
+  },
+  {
+   "provider": "vast",
+   "gpu": "RTX 5070",
+   "tier": "marketplace min, per GPU",
+   "usd_hr": 0.1356,
+   "location": "Vietnam, VN",
+   "eu_location": false,
+   "source": "https://console.vast.ai/api/v0/bundles/",
+   "source_updated_at": null,
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.1356
   },
   {
    "provider": "vast",
-   "gpu": "Q RTX 6000",
+   "gpu": "RTX 2060S",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.1356,
-   "location": "Minnesota, US",
+   "usd_hr": 0.0681,
+   "location": "Vietnam, VN",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.1356
+   "native_price_hr": 0.0681
   },
   {
    "provider": "vast",
-   "gpu": "RTX 2080 Ti",
+   "gpu": "RTX 3070 Ti",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0744,
-   "location": "China, CN",
+   "usd_hr": 0.137,
+   "location": "Norway, NO",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.0744
+   "native_price_hr": 0.137
+  },
+  {
+   "provider": "vast",
+   "gpu": "Tesla V100",
+   "tier": "marketplace min, per GPU",
+   "usd_hr": 0.1474,
+   "location": "Missouri, US",
+   "eu_location": false,
+   "source": "https://console.vast.ai/api/v0/bundles/",
+   "source_updated_at": null,
+   "fetched_at": "2026-12-25T23:57:13+00:00",
+   "currency": "USD",
+   "native_price_hr": 0.1474
   },
   {
    "provider": "vast",
@@ -1661,126 +1622,139 @@
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
    "native_price_hr": 0.1489
   },
   {
    "provider": "vast",
-   "gpu": "RTX A2000",
+   "gpu": "RTX 5060",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.1504,
-   "location": "Norway, NO",
+   "usd_hr": 0.0885,
+   "location": "California, US",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.1504
-  },
-  {
-   "provider": "vast",
-   "gpu": "RTX A4000",
-   "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0767,
-   "location": "Japan, JP",
-   "eu_location": false,
-   "source": "https://console.vast.ai/api/v0/bundles/",
-   "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
-   "currency": "USD",
-   "native_price_hr": 0.0767
+   "native_price_hr": 0.0885
   },
   {
    "provider": "vast",
    "gpu": "RTX 4080S",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.1556,
+   "usd_hr": 0.1796,
    "location": "China, CN",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.1556
+   "native_price_hr": 0.1796
   },
   {
    "provider": "vast",
-   "gpu": "RTX 4060",
+   "gpu": "GTX 1070",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0819,
-   "location": "Nevada, US",
+   "usd_hr": 0.0472,
+   "location": "South Korea, KR",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.0819
+   "native_price_hr": 0.0472
   },
   {
    "provider": "vast",
-   "gpu": "RTX 3090",
+   "gpu": "RTX 5080",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.1696,
-   "location": "California, US",
+   "usd_hr": 0.1889,
+   "location": "Massachusetts, US",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.1696
+   "native_price_hr": 0.1889
   },
   {
    "provider": "vast",
-   "gpu": "Tesla T4",
+   "gpu": "RTX 5070 Ti",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.0944,
-   "location": "Hong Kong, HK",
+   "usd_hr": 0.2015,
+   "location": "Norway, NO",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.0944
-  },
-  {
-   "provider": "vast",
-   "gpu": "RTX 5060 Ti",
-   "tier": "marketplace min, per GPU",
-   "usd_hr": 0.1969,
-   "location": "Germany, DE",
-   "eu_location": true,
-   "source": "https://console.vast.ai/api/v0/bundles/",
-   "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
-   "currency": "USD",
-   "native_price_hr": 0.1969
-  },
-  {
-   "provider": "vast",
-   "gpu": "RTX 4080",
-   "tier": "marketplace min, per GPU",
-   "usd_hr": 0.2007,
-   "location": "Japan, JP",
-   "eu_location": false,
-   "source": "https://console.vast.ai/api/v0/bundles/",
-   "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
-   "currency": "USD",
-   "native_price_hr": 0.2007
+   "native_price_hr": 0.2015
   },
   {
    "provider": "vast",
    "gpu": "RTX 4000Ada",
    "tier": "marketplace min, per GPU",
-   "usd_hr": 0.203,
-   "location": "Virginia, US",
+   "usd_hr": 0.2022,
+   "location": "Japan, JP",
    "eu_location": false,
    "source": "https://console.vast.ai/api/v0/bundles/",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:16+00:00",
+   "fetched_at": "2026-12-25T23:57:13+00:00",
    "currency": "USD",
-   "native_price_hr": 0.203
+   "native_price_hr": 0.2022
+  },
+  {
+   "provider": "vast",
+   "gpu": "RTX 4080",
+   "tier": "marketplace min, per GPU",
+   "usd_hr": 0.2022,
+   "location": "Japan, JP",
+   "eu_location": false,
+   "source": "https://console.vast.ai/api/v0/bundles/",
+   "source_updated_at": null,
+   "fetched_at": "2026-12-25T23:57:13+00:00",
+   "currency": "USD",
+   "native_price_hr": 0.2022
+  },
+  {
+   "provider": "vast",
+   "gpu": "RTX 3060",
+   "tier": "marketplace min, per GPU",
+   "usd_hr": 0.2064,
+   "location": "Czechia, CZ",
+   "eu_location": true,
+   "source": "https://console.vast.ai/api/v0/bundles/",
+   "source_updated_at": null,
+   "fetched_at": "2026-12-25T23:57:13+00:00",
+   "currency": "USD",
+   "native_price_hr": 0.2064
+  },
+  {
+   "provider": "vast",
+   "gpu": "RTX 4070 Ti",
+   "tier": "marketplace min, per GPU",
+   "usd_hr": 0.1078,
+   "location": "Japan, JP",
+   "eu_location": false,
+   "source": "https://console.vast.ai/api/v0/bundles/",
+   "source_updated_at": null,
+   "fetched_at": "2026-12-25T23:57:13+00:00",
+   "currency": "USD",
+   "native_price_hr": 0.1078
+  },
+  {
+   "provider": "vast",
+   "gpu": "RTX A5000",
+   "tier": "marketplace min, per GPU",
+   "usd_hr": 0.2323,
+   "location": "Ireland, IE",
+   "eu_location": true,
+   "source": "https://console.vast.ai/api/v0/bundles/",
+   "source_updated_at": null,
+   "fetched_at": "2026-12-25T23:57:13+00:00",
+   "currency": "USD",
+   "native_price_hr": 0.2323
   },
   {
    "provider": "ovhcloud",
@@ -1794,7 +1768,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -1808,7 +1782,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -1822,7 +1796,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -1836,7 +1810,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -1850,7 +1824,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -1864,7 +1838,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -1878,7 +1852,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -1892,7 +1866,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -1906,7 +1880,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -1920,7 +1894,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -1934,7 +1908,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -1948,7 +1922,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -1962,7 +1936,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -1976,7 +1950,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -1990,7 +1964,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -2004,7 +1978,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -2018,7 +1992,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -2032,7 +2006,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -2046,7 +2020,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -2060,7 +2034,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -2074,7 +2048,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -2088,7 +2062,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -2102,7 +2076,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -2116,7 +2090,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -2130,7 +2104,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -2144,7 +2118,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -2158,7 +2132,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -2172,7 +2146,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -2186,7 +2160,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -2200,7 +2174,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -2214,7 +2188,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "ovhcloud",
@@ -2228,7 +2202,7 @@
    "eu_location": null,
    "source": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:19+00:00"
+   "fetched_at": "2026-12-25T23:57:16+00:00"
   },
   {
    "provider": "verda",
@@ -2242,7 +2216,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2256,7 +2230,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2270,7 +2244,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2284,7 +2258,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2298,7 +2272,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2312,7 +2286,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2326,7 +2300,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2340,7 +2314,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2354,7 +2328,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2368,7 +2342,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2382,7 +2356,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2396,7 +2370,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2410,7 +2384,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2424,7 +2398,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2438,7 +2412,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2452,7 +2426,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2466,7 +2440,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2480,7 +2454,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2494,7 +2468,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2508,7 +2482,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2522,7 +2496,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2536,7 +2510,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2550,7 +2524,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2564,7 +2538,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2578,7 +2552,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2592,7 +2566,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2606,7 +2580,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2620,7 +2594,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2634,7 +2608,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2648,7 +2622,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2662,7 +2636,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2676,7 +2650,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2690,7 +2664,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2704,7 +2678,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2718,7 +2692,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2732,7 +2706,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2746,7 +2720,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2760,7 +2734,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2774,7 +2748,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2788,7 +2762,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2802,7 +2776,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2816,7 +2790,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2830,7 +2804,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2844,7 +2818,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2858,7 +2832,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2872,7 +2846,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2886,7 +2860,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2900,7 +2874,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2914,7 +2888,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2928,7 +2902,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2942,7 +2916,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2956,7 +2930,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2970,7 +2944,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2984,7 +2958,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -2998,7 +2972,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -3012,7 +2986,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -3026,7 +3000,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "verda",
@@ -3040,7 +3014,7 @@
    "eu_location": null,
    "source": "https://api.datacrunch.io/v1/instance-types",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:23+00:00"
+   "fetched_at": "2026-12-25T23:57:19+00:00"
   },
   {
    "provider": "gcore",
@@ -3054,7 +3028,7 @@
    "eu_location": null,
    "source": "https://gcore.com/pricing/ai",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:35+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "gcore",
@@ -3068,7 +3042,7 @@
    "eu_location": null,
    "source": "https://gcore.com/pricing/ai",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:35+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "gcore",
@@ -3082,7 +3056,7 @@
    "eu_location": null,
    "source": "https://gcore.com/pricing/ai",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:35+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "gcore",
@@ -3096,7 +3070,7 @@
    "eu_location": null,
    "source": "https://gcore.com/pricing/ai",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:35+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "gcore",
@@ -3110,7 +3084,7 @@
    "eu_location": null,
    "source": "https://gcore.com/pricing/ai",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:35+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3124,7 +3098,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3138,7 +3112,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3152,7 +3126,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3166,7 +3140,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3180,7 +3154,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3194,7 +3168,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3208,7 +3182,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3222,7 +3196,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3236,7 +3210,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3250,7 +3224,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3264,7 +3238,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3278,7 +3252,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3292,7 +3266,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3306,7 +3280,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3320,7 +3294,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3334,7 +3308,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3348,7 +3322,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3362,7 +3336,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3376,7 +3350,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3390,7 +3364,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3404,7 +3378,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3418,7 +3392,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "lambda",
@@ -3432,7 +3406,7 @@
    "eu_location": null,
    "source": "https://lambda.ai/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "coreweave",
@@ -3446,7 +3420,7 @@
    "eu_location": null,
    "source": "https://www.coreweave.com/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "coreweave",
@@ -3460,7 +3434,7 @@
    "eu_location": null,
    "source": "https://www.coreweave.com/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "coreweave",
@@ -3474,7 +3448,7 @@
    "eu_location": null,
    "source": "https://www.coreweave.com/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "coreweave",
@@ -3488,7 +3462,7 @@
    "eu_location": null,
    "source": "https://www.coreweave.com/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "coreweave",
@@ -3502,7 +3476,7 @@
    "eu_location": null,
    "source": "https://www.coreweave.com/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "coreweave",
@@ -3516,7 +3490,7 @@
    "eu_location": null,
    "source": "https://www.coreweave.com/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "coreweave",
@@ -3530,7 +3504,7 @@
    "eu_location": null,
    "source": "https://www.coreweave.com/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "coreweave",
@@ -3544,7 +3518,7 @@
    "eu_location": null,
    "source": "https://www.coreweave.com/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "coreweave",
@@ -3558,7 +3532,7 @@
    "eu_location": null,
    "source": "https://www.coreweave.com/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "coreweave",
@@ -3572,7 +3546,7 @@
    "eu_location": null,
    "source": "https://www.coreweave.com/pricing",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:24+00:00"
   },
   {
    "provider": "digitalocean",
@@ -3586,7 +3560,7 @@
    "eu_location": null,
    "source": "https://www.digitalocean.com/pricing/gpu-droplets",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:25+00:00"
   },
   {
    "provider": "digitalocean",
@@ -3600,7 +3574,7 @@
    "eu_location": null,
    "source": "https://www.digitalocean.com/pricing/gpu-droplets",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:25+00:00"
   },
   {
    "provider": "digitalocean",
@@ -3614,7 +3588,7 @@
    "eu_location": null,
    "source": "https://www.digitalocean.com/pricing/gpu-droplets",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:25+00:00"
   },
   {
    "provider": "digitalocean",
@@ -3628,7 +3602,7 @@
    "eu_location": null,
    "source": "https://www.digitalocean.com/pricing/gpu-droplets",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:25+00:00"
   },
   {
    "provider": "digitalocean",
@@ -3642,7 +3616,7 @@
    "eu_location": null,
    "source": "https://www.digitalocean.com/pricing/gpu-droplets",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:25+00:00"
   },
   {
    "provider": "digitalocean",
@@ -3656,7 +3630,7 @@
    "eu_location": null,
    "source": "https://www.digitalocean.com/pricing/gpu-droplets",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:25+00:00"
   },
   {
    "provider": "digitalocean",
@@ -3670,7 +3644,7 @@
    "eu_location": null,
    "source": "https://www.digitalocean.com/pricing/gpu-droplets",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:36+00:00"
+   "fetched_at": "2026-12-25T23:57:25+00:00"
   },
   {
    "provider": "vultr",
@@ -3684,7 +3658,7 @@
    "eu_location": null,
    "source": "https://api.vultr.com/v2/plans?type=vcg&per_page=500",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:38+00:00"
+   "fetched_at": "2026-12-25T23:57:26+00:00"
   },
   {
    "provider": "vultr",
@@ -3698,7 +3672,7 @@
    "eu_location": null,
    "source": "https://api.vultr.com/v2/plans?type=vcg&per_page=500",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:38+00:00"
+   "fetched_at": "2026-12-25T23:57:26+00:00"
   },
   {
    "provider": "vultr",
@@ -3712,7 +3686,7 @@
    "eu_location": null,
    "source": "https://api.vultr.com/v2/plans?type=vcg&per_page=500",
    "source_updated_at": null,
-   "fetched_at": "2026-12-25T20:00:38+00:00"
+   "fetched_at": "2026-12-25T23:57:26+00:00"
   }
  ]
 }
